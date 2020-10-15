@@ -16,7 +16,7 @@ import exampleVisitor from './visitors/exampleVisitor.mjs';
 const { argv } = yargs.usage('Usage: $0 -i <input file>').demandOption(['i']);
 const ast = readJsonFile(argv.i);
 
-function addNodePositions(oldAST) {
+function transformation1(oldAST) {
   // We'll create a `newAst` which like our previous AST will have a SourceUnit
   // node at the top.
   const newAST = {
@@ -50,7 +50,7 @@ function addNodePositions(oldAST) {
 function transformer() {
   logger.debug('ast', ast);
 
-  const newAST = addNodePositions(ast);
+  const newAST = transformation1(ast);
   return newAST;
 }
 
