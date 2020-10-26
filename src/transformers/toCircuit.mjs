@@ -57,6 +57,7 @@ export default function toCircuit(ast, options) {
   // transpile to a circuit AST:
   logger.info('Transforming the .zsol AST to a .zok AST...');
   const newAST = transformation1(ast);
+  console.log(newAST);
   const newASTFilePath = pathjs.join(options.circuitsDirPath, `${options.inputFileName}_ast.json`);
   fs.writeFileSync(newASTFilePath, JSON.stringify(newAST, null, 4));
 

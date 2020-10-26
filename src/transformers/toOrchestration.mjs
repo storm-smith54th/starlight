@@ -1,0 +1,77 @@
+/* eslint-disable no-param-reassign */
+
+import fs from 'fs';
+import pathjs from 'path';
+import NodePath from '../traverse/NodePath.mjs';
+import logger from '../utils/logger.mjs';
+import traverse from '../traverse/traverse.mjs';
+import explode from './visitors/explode.mjs';
+import visitor from './visitors/toOrchestrationVisitor.mjs';
+import codeGenerator from '../codeGenerators/toOrchestration.mjs';
+
+/**
+ * Inspired by the Transformer
+ * https://github.com/jamiebuilds/the-super-tiny-compiler
+ */
+
+function transformation1(oldAST) {
+  // We'll create a `newAst` which like our previous AST will have a SourceUnit
+  // node at the top.
+  const newAST = {
+    nodeType: 'Folder',
+    files: [],
+  };
+
+  const state = {
+    stopTraversal: false,
+    skipSubnodes: false,
+  };
+
+  const scope = {};
+
+  oldAST._context = newAST.files;
+  const dummyParent = {
+    ast: oldAST,
+  };
+  dummyParent._context = newAST;
+
+  const path = new NodePath({
+    parent: dummyParent,
+    key: 'ast', // since parent.ast = node
+    container: oldAST,
+    node: oldAST,
+  });
+
+  // We'll start by calling the traverser function with our ast and a visitor.
+  // The newAST will be mutated through this traversal process.
+  path.traverse(explode(visitor), state, scope);
+
+  // At the end of our transformer function we'll return the new ast that we
+  // just created.
+  return newAST;
+}
+
+// A transformer function which will accept an ast.
+export default function toOrchestration(ast, options) {
+  // transpile to a node AST:
+  logger.info('Transforming the .zsol AST to a .zok AST...');
+  const newAST = transformation1(ast);
+  const newASTFilePath = pathjs.join(options.nodeDirPath, `${options.inputFileName}.mjs`);
+  fs.writeFileSync(newASTFilePath, JSON.stringify(newAST, null, 4));
+
+  // generate the node files from the newly created circuit AST:
+  logger.info('Generating files from the .mjs AST...');
+  const nodeFileData = codeGenerator(newAST);
+
+  // save the node files to the output dir:
+  // also, work out the .mjs imports
+  logger.info(`Saving .mjs files to the zApp output directory ${options.nodeDirPath}...`);
+  for (const fileObj of nodeFileData) {
+    const filepath = pathjs.join(options.outputDirPath, fileObj.filepath);
+    const dir = pathjs.dirname(filepath);
+    console.log(`About to save to ${filepath}...`);
+    if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true }); // required to create the nested folders for common import files.
+    fs.writeFileSync(filepath, fileObj.file);
+  }
+  logger.info('Node transpilation complete.');
+}
