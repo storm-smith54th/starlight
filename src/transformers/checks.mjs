@@ -53,11 +53,11 @@ function transformation1(oldAST) {
   logger.info('Incrementations marked');
   path.traverse(explode(referencedVisitor), state);
   logger.info('References marked');
-  return path.traverse(explode(wholeVisitor), state);
+  path.traverse(explode(wholeVisitor), state);
 
   // At the end of our transformer function we'll return the new ast that we
   // just created.
-  // return path;
+  return path;
 }
 
 // A transformer function which will accept an ast.
