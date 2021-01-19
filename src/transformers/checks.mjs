@@ -9,7 +9,7 @@ import unsupportedVisitor from './visitors/checks/unsupportedVisitor.mjs';
 import externalCallVisitor from './visitors/checks/externalCallVisitor.mjs';
 import decoratorVisitor from './visitors/checks/decoratorVisitor.mjs';
 import incrementedVisitor from './visitors/checks/incrementedVisitor.mjs';
-import referencedVisitor from './visitors/checks/referencedVisitor.mjs';
+import accessedVisitor from './visitors/checks/referencedVisitor.mjs';
 import wholeVisitor from './visitors/checks/wholeVisitor.mjs';
 
 /**
@@ -51,21 +51,21 @@ function transformation1(oldAST) {
   logger.info('No conflicting known/unknown decorators');
   path.traverse(explode(incrementedVisitor), state);
   logger.info('Incrementations marked');
-  path.traverse(explode(referencedVisitor), state);
-  logger.info(`'Consultations' marked`);
+  path.traverse(explode(accessedVisitor), state);
+  logger.info('Accessed values marked');
   path.traverse(explode(wholeVisitor), state);
 
   // At the end of our transformer function we'll return the new ast that we
   // just created.
-  return newAST;
+  return path;
 }
 
 // A transformer function which will accept an ast.
 export default function checks(ast, options) {
   logger.info('Performing checks on the zsol AST...');
-  const newAST = transformation1(ast);
-  const newASTFilePath = pathjs.join(options.circuitsDirPath, `${options.inputFileName}_ast.json`);
-  fs.writeFileSync(newASTFilePath, JSON.stringify(newAST, null, 4));
+  const indicator = transformation1(ast);
+  //  const newASTFilePath = pathjs.join(options.circuitsDirPath, `${options.inputFileName}_ast.json`);
+  //  fs.writeFileSync(newASTFilePath, JSON.stringify(newAST, null, 4));
 
   // generate the circuit files from the newly created circuit AST:
   // logger.info('Generating files from the .zok AST...');
@@ -80,5 +80,6 @@ export default function checks(ast, options) {
   //   if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true }); // required to create the nested folders for common import files.
   //   fs.writeFileSync(filepath, fileObj.file);
   // }
-  logger.info('Circuit transpilation complete.');
+  logger.info('Checks complete.');
+  return indicator;
 }
