@@ -17,6 +17,7 @@
     },
     {
       "scopeId": 107,
+      "scopeName": "Escrow",
       "scopeType": "ContractDefinition",
       "bindings": {
         "4": {
@@ -95,7 +96,7 @@
                 "nodeType": "Identifier",
                 "overloadedDeclarations": [],
                 "referencedDeclaration": 4294967281,
-                "src": "818:3:1",
+                "src": "815:3:1",
                 "typeDescriptions": {
                   "typeIdentifier": "t_magic_message",
                   "typeString": "msg"
@@ -133,7 +134,7 @@
             "nodeType": "Identifier",
             "overloadedDeclarations": [],
             "referencedDeclaration": 4294967281,
-            "src": "818:3:1",
+            "src": "815:3:1",
             "typeDescriptions": {
               "typeIdentifier": "t_magic_message",
               "typeString": "msg"
@@ -204,6 +205,7 @@
     },
     {
       "scopeId": 28,
+      "scopeName": "",
       "scopeType": "FunctionDefinition",
       "bindings": {
         "13": {
@@ -347,12 +349,13 @@
     },
     {
       "scopeId": 58,
+      "scopeName": "deposit",
       "scopeType": "FunctionDefinition",
       "bindings": {
         "30": {
           "kind": "VariableDeclaration",
           "id": 30,
-          "name": "amountDeposit",
+          "name": "amount",
           "stateVariable": false,
           "isSecret": false,
           "isReferenced": true,
@@ -431,7 +434,7 @@
             "nodeType": "Identifier",
             "overloadedDeclarations": [],
             "referencedDeclaration": 4294967281,
-            "src": "818:3:1",
+            "src": "815:3:1",
             "typeDescriptions": {
               "typeIdentifier": "t_magic_message",
               "typeString": "msg"
@@ -442,7 +445,7 @@
         "30": {
           "kind": "VariableDeclaration",
           "id": 30,
-          "name": "amountDeposit",
+          "name": "amount",
           "stateVariable": false,
           "isSecret": false,
           "isReferenced": true,
@@ -515,7 +518,7 @@
                 "nodeType": "Identifier",
                 "overloadedDeclarations": [],
                 "referencedDeclaration": 4294967281,
-                "src": "818:3:1",
+                "src": "815:3:1",
                 "typeDescriptions": {
                   "typeIdentifier": "t_magic_message",
                   "typeString": "msg"
@@ -553,7 +556,7 @@
             "nodeType": "Identifier",
             "overloadedDeclarations": [],
             "referencedDeclaration": 4294967281,
-            "src": "818:3:1",
+            "src": "815:3:1",
             "typeDescriptions": {
               "typeIdentifier": "t_magic_message",
               "typeString": "msg"
@@ -594,7 +597,6 @@
               "newCommitmentRequired": true,
               "isNullified": false,
               "initialisationRequired": true,
-              "isUnknown": true,
               "isIncremented": true,
               "isDecremented": false,
               "binding": {
@@ -629,7 +631,7 @@
                   "nodeType": "Identifier",
                   "overloadedDeclarations": [],
                   "referencedDeclaration": 4294967281,
-                  "src": "818:3:1",
+                  "src": "815:3:1",
                   "typeDescriptions": {
                     "typeIdentifier": "t_magic_message",
                     "typeString": "msg"
@@ -654,6 +656,7 @@
     },
     {
       "scopeId": 79,
+      "scopeName": "transfer",
       "scopeType": "FunctionDefinition",
       "bindings": {
         "60": {
@@ -684,7 +687,7 @@
         "62": {
           "kind": "VariableDeclaration",
           "id": 62,
-          "name": "amountTransfer",
+          "name": "amount",
           "stateVariable": false,
           "isSecret": true,
           "isReferenced": true,
@@ -756,7 +759,7 @@
         "62": {
           "kind": "VariableDeclaration",
           "id": 62,
-          "name": "amountTransfer",
+          "name": "amount",
           "stateVariable": false,
           "isSecret": true,
           "isReferenced": true,
@@ -830,7 +833,7 @@
                 "nodeType": "Identifier",
                 "overloadedDeclarations": [],
                 "referencedDeclaration": 4294967281,
-                "src": "818:3:1",
+                "src": "815:3:1",
                 "typeDescriptions": {
                   "typeIdentifier": "t_magic_message",
                   "typeString": "msg"
@@ -868,7 +871,7 @@
             "nodeType": "Identifier",
             "overloadedDeclarations": [],
             "referencedDeclaration": 4294967281,
-            "src": "818:3:1",
+            "src": "815:3:1",
             "typeDescriptions": {
               "typeIdentifier": "t_magic_message",
               "typeString": "msg"
@@ -930,7 +933,7 @@
                 "nodeType": "Identifier",
                 "overloadedDeclarations": [],
                 "referencedDeclaration": 4294967281,
-                "src": "818:3:1",
+                "src": "815:3:1",
                 "typeDescriptions": {
                   "typeIdentifier": "t_magic_message",
                   "typeString": "msg"
@@ -968,7 +971,7 @@
             "nodeType": "Identifier",
             "overloadedDeclarations": [],
             "referencedDeclaration": 4294967281,
-            "src": "818:3:1",
+            "src": "815:3:1",
             "typeDescriptions": {
               "typeIdentifier": "t_magic_message",
               "typeString": "msg"
@@ -1042,7 +1045,7 @@
                   "nodeType": "Identifier",
                   "overloadedDeclarations": [],
                   "referencedDeclaration": 4294967281,
-                  "src": "818:3:1",
+                  "src": "815:3:1",
                   "typeDescriptions": {
                     "typeIdentifier": "t_magic_message",
                     "typeString": "msg"
@@ -1121,12 +1124,13 @@
     },
     {
       "scopeId": 106,
+      "scopeName": "withdraw",
       "scopeType": "FunctionDefinition",
       "bindings": {
         "81": {
           "kind": "VariableDeclaration",
           "id": 81,
-          "name": "amountWithdraw",
+          "name": "amount",
           "stateVariable": false,
           "isSecret": false,
           "isReferenced": true,
@@ -1205,7 +1209,7 @@
             "nodeType": "Identifier",
             "overloadedDeclarations": [],
             "referencedDeclaration": 4294967281,
-            "src": "818:3:1",
+            "src": "815:3:1",
             "typeDescriptions": {
               "typeIdentifier": "t_magic_message",
               "typeString": "msg"
@@ -1216,7 +1220,7 @@
         "81": {
           "kind": "VariableDeclaration",
           "id": 81,
-          "name": "amountWithdraw",
+          "name": "amount",
           "stateVariable": false,
           "isSecret": false,
           "isReferenced": true,
@@ -1289,7 +1293,7 @@
                 "nodeType": "Identifier",
                 "overloadedDeclarations": [],
                 "referencedDeclaration": 4294967281,
-                "src": "818:3:1",
+                "src": "815:3:1",
                 "typeDescriptions": {
                   "typeIdentifier": "t_magic_message",
                   "typeString": "msg"
@@ -1327,7 +1331,7 @@
             "nodeType": "Identifier",
             "overloadedDeclarations": [],
             "referencedDeclaration": 4294967281,
-            "src": "818:3:1",
+            "src": "815:3:1",
             "typeDescriptions": {
               "typeIdentifier": "t_magic_message",
               "typeString": "msg"
@@ -1389,7 +1393,7 @@
                 "nodeType": "Identifier",
                 "overloadedDeclarations": [],
                 "referencedDeclaration": 4294967281,
-                "src": "818:3:1",
+                "src": "815:3:1",
                 "typeDescriptions": {
                   "typeIdentifier": "t_magic_message",
                   "typeString": "msg"
@@ -1427,7 +1431,7 @@
             "nodeType": "Identifier",
             "overloadedDeclarations": [],
             "referencedDeclaration": 4294967281,
-            "src": "818:3:1",
+            "src": "815:3:1",
             "typeDescriptions": {
               "typeIdentifier": "t_magic_message",
               "typeString": "msg"
@@ -1501,7 +1505,7 @@
                   "nodeType": "Identifier",
                   "overloadedDeclarations": [],
                   "referencedDeclaration": 4294967281,
-                  "src": "818:3:1",
+                  "src": "815:3:1",
                   "typeDescriptions": {
                     "typeIdentifier": "t_magic_message",
                     "typeString": "msg"
@@ -1531,7 +1535,7 @@
   "errorType": null,
   "errorMessage": null,
   "warningMessages": [
-    "Non-secret parameter amountDeposit used to assign secret variable balances",
-    "Non-secret parameter amountWithdraw used to assign secret variable balances"
+    "Non-secret parameter amount used to assign secret variable balances",
+    "Non-secret parameter amount used to assign secret variable balances"
   ]
 }
