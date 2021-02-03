@@ -44,11 +44,39 @@
           "nullifyingPaths": [
             18
           ],
+          "increments": [
+            {
+              "id": 9,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 5,
+              "src": "171:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
+          "decrements": [
+            {
+              "id": 19,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 15,
+              "src": "247:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
           "isMapping": false,
           "mappingKey": null,
           "isKnown": false,
           "isWhole": false,
-          "isPartitioned": false,
+          "isPartitioned": true,
           "isOwned": false,
           "owner": null,
           "isUnknown": true,
@@ -99,6 +127,8 @@
           "isNullified": false,
           "nullificationCount": 0,
           "nullifyingPaths": [],
+          "increments": [],
+          "decrements": [],
           "isMapping": false,
           "mappingKey": null,
           "isKnown": false,
@@ -132,11 +162,39 @@
           "nullifyingPaths": [
             18
           ],
+          "increments": [
+            {
+              "id": 9,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 5,
+              "src": "171:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
+          "decrements": [
+            {
+              "id": 19,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 15,
+              "src": "247:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
           "isMapping": false,
           "mappingKey": null,
           "isKnown": false,
           "isWhole": false,
-          "isPartitioned": false,
+          "isPartitioned": true,
           "isOwned": false,
           "owner": null,
           "isUnknown": true,
@@ -161,6 +219,8 @@
           "isNullified": false,
           "nullificationCount": 0,
           "nullifyingPaths": [],
+          "increments": [],
+          "decrements": [],
           "isMapping": false,
           "mappingKey": null,
           "isKnown": false,
@@ -194,11 +254,39 @@
           "nullifyingPaths": [
             18
           ],
+          "increments": [
+            {
+              "id": 9,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 5,
+              "src": "171:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
+          "decrements": [
+            {
+              "id": 19,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 15,
+              "src": "247:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
           "isMapping": false,
           "mappingKey": null,
           "isKnown": false,
           "isWhole": false,
-          "isPartitioned": false,
+          "isPartitioned": true,
           "isOwned": false,
           "owner": null,
           "isUnknown": true,
@@ -227,6 +315,21 @@
           "isNullified": false,
           "initialisationRequired": true,
           "isUnknown": true,
+          "increments": [
+            {
+              "id": 9,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 5,
+              "src": "171:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
+          "decrements": [],
           "isIncremented": true,
           "isDecremented": false,
           "isWhole": false,
@@ -261,6 +364,8 @@
           "isNullified": false,
           "nullificationCount": 0,
           "nullifyingPaths": [],
+          "increments": [],
+          "decrements": [],
           "isMapping": false,
           "mappingKey": null,
           "isKnown": false,
@@ -294,11 +399,39 @@
           "nullifyingPaths": [
             18
           ],
+          "increments": [
+            {
+              "id": 9,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 5,
+              "src": "171:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
+          "decrements": [
+            {
+              "id": 19,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 15,
+              "src": "247:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
           "isMapping": false,
           "mappingKey": null,
           "isKnown": false,
           "isWhole": false,
-          "isPartitioned": false,
+          "isPartitioned": true,
           "isOwned": false,
           "owner": null,
           "isUnknown": true,
@@ -323,6 +456,8 @@
           "isNullified": false,
           "nullificationCount": 0,
           "nullifyingPaths": [],
+          "increments": [],
+          "decrements": [],
           "isMapping": false,
           "mappingKey": null,
           "isKnown": false,
@@ -356,11 +491,39 @@
           "nullifyingPaths": [
             18
           ],
+          "increments": [
+            {
+              "id": 9,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 5,
+              "src": "171:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
+          "decrements": [
+            {
+              "id": 19,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 15,
+              "src": "247:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
           "isMapping": false,
           "mappingKey": null,
           "isKnown": false,
           "isWhole": false,
-          "isPartitioned": false,
+          "isPartitioned": true,
           "isOwned": false,
           "owner": null,
           "isUnknown": true,
@@ -393,11 +556,39 @@
           "nullifyingPaths": [
             18
           ],
+          "increments": [
+            {
+              "id": 9,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 5,
+              "src": "171:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
+          "decrements": [
+            {
+              "id": 19,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 15,
+              "src": "247:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
           "isMapping": false,
           "mappingKey": null,
           "isKnown": false,
           "isWhole": false,
-          "isPartitioned": false,
+          "isPartitioned": true,
           "isOwned": false,
           "owner": null,
           "isUnknown": true,
@@ -422,8 +613,23 @@
           "oldCommitmentAccessRequired": true,
           "isModified": true,
           "newCommitmentRequired": true,
-          "isNullified": false,
+          "isNullified": true,
           "initialisationRequired": true,
+          "increments": [],
+          "decrements": [
+            {
+              "id": 19,
+              "name": "param1",
+              "nodeType": "Identifier",
+              "overloadedDeclarations": [],
+              "referencedDeclaration": 15,
+              "src": "247:6:0",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            }
+          ],
           "isIncremented": true,
           "isDecremented": true,
           "isWhole": false,
