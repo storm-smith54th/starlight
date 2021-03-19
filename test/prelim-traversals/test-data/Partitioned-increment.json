@@ -142,7 +142,7 @@
       "nullifiedBindings": {},
       "indicators": {
         "zkSnarkVerificationRequired": true,
-        "oldCommitmentAccessRequired": true,
+        "oldCommitmentAccessRequired": false,
         "nullifiersRequired": true,
         "newCommitmentsRequired": true
       }
@@ -500,7 +500,6 @@
           ],
           "modificationCount": 1,
           "isReferenced": true,
-          "oldCommitmentAccessRequired": true,
           "isModified": true,
           "newCommitmentRequired": true,
           "isNullified": false,
@@ -592,10 +591,12 @@
           "isPartitionedReason": [
             "Incremented and marked as unknown"
           ],
+          "oldCommitmentAccessRequired": false,
           "nullifyingPaths": [],
           "nullificationCount": 0
         }
-      }
+      },
+      "interactsWithSecret": true
     }
   ],
   "errorType": null,
