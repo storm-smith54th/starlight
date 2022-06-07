@@ -6,11 +6,11 @@ contract MyContract {
 
     secret uint256 private a;
 
-    function incr(secret uint256 param1) public {
+    function incr(secret uint256 param1) public  {
         unknown a += param1;
     }
 
-    function decr(secret uint256 param1) public {
+    function decr(secret uint256 param1) public  {
         a -= param1;
     }
 }
