@@ -7,15 +7,12 @@ contract Test {
 uint256 public z;
 secret uint256 private k;
 
-function add(uint256 j) public {
+function add(uint256 j, uint256 m) public {
 uint256 i;
 for(i =0; i<5; i++) {
-    z = j;
-    z = j+2;
-  if(z > 5) {
-    break;
-    }
+k= k+j;
+    z = m+2;
   }
-    k= k+j;
+
   }
 }
