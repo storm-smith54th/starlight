@@ -13,8 +13,15 @@ contract Assign {
     return b;
   }
 
+  function add1( secret uint256 value, uint256 value1) public  returns (uint256) {
+    a += value;
+    b += value1 + 2;
+    return b;
+  }
+
   function remove(secret uint256 value, uint256 value1) public {
     uint256 c = add(value, value1);
-    a -= c;
+    uint256 d = add1(value, value1);
+    a -= c + d ;
   }
 }
